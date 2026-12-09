@@ -1,4 +1,4 @@
-# Titre du projet
+# Completion-corpus-airbnb
 
 Ce projet s'inscrit dans le cadre de mon master d'humanités numériques co-acrédité par l'*Université Lumière Lyon 2*, l'*Université Jean Moulin Lyon 3*, l'*École Nationale Supérieure des Sciences de l'Information et des Bibliothèques, et l'École Normale Supérieure de Lyon*. 
 

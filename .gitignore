@@ -1,0 +1,2 @@
+# Ignore les .csv du dossier 'data' pour les push. Les fichiers sont lourd et je ne veux pas charger mon LFS.
+data/*.csv
